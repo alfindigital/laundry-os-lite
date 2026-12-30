@@ -1,6 +1,6 @@
 ﻿# Laundry OS Lite
 
-[Demo fiktif](https://alfin.is-a.dev/laundry-os-lite/?demo) · Kasir laundry berbahasa Indonesia · MIT
+[Demo fiktif](https://aturlaundry.web.id/?demo) · Kasir laundry berbahasa Indonesia · MIT
 
 Pilih **Mulai data pribadi** sebelum mencatat transaksi asli. Perubahan demo hilang saat keluar. Satu nota memuat satu layanan. Masukkan berat hingga dua desimal atau jumlah satuan bulat. Total dibulatkan ke rupiah terdekat.
 

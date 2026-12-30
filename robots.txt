@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aturlaundry.web.id/sitemap.xml
